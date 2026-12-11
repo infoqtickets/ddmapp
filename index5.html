@@ -177,6 +177,20 @@
                                             </div>
                                         </a>
 									<li>
+                                        <a href="javascript:checkAppVersion()" class="item-content item-link">
+                                            <div class="dz-inner">
+                                                <div class="dz-title">Check app version</div>
+                                            </div>
+                                        </a>
+                                    </li>
+									<li>
+                                        <a href="javascript:testAppVersionPopup()" class="item-content item-link">
+                                            <div class="dz-inner">
+                                                <div class="dz-title">Test update popup (simulate version)</div>
+                                            </div>
+                                        </a>
+                                    </li>
+									<li>
                                         <a href="scanner.html" class="item-content item-link">
                                             <div class="dz-inner">
                                                 <div class="dz-title">Go to scanner</div>
@@ -194,8 +208,30 @@
 		</div>    
 	</div>
 	<!-- Page Content End-->
-	
-</div>    
+
+	<!-- Update popup -->
+	<div class="modal fade" id="updateAppModal" tabindex="-1" aria-hidden="true">
+		<div class="modal-dialog modal-dialog-centered">
+			<div class="modal-content" style="border: 1px solid #e0a200; border-radius: 12px;">
+				<div class="modal-header">
+					<h5 class="modal-title">Update available</h5>
+					<button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close"></button>
+				</div>
+				<div class="modal-body">
+					<p>A new version of this app is available. Please update the app to get the latest features and fixes.</p>
+					<p id="updateAppVersions" style="font-size: 0.8rem; opacity: 0.7;"></p>
+				</div>
+				<div class="modal-footer">
+					<button type="button" class="btn" style="background-color: transparent; border: 1px solid var(--primary); color: var(--primary);" data-bs-dismiss="modal">Later</button>
+					<a id="updateAppBtnIos" href="javascript:openAppStore('ios');" class="btn btn-primary" style="display: none;">Update in App Store</a>
+					<a id="updateAppBtnAndroid" href="javascript:openAppStore('android');" class="btn btn-primary" style="display: none;">Update in Google Play</a>
+				</div>
+			</div>
+		</div>
+	</div>
+	<!-- Update popup End-->
+
+</div>
 
 <!--**********************************
     Scripts
@@ -229,6 +265,95 @@ function tap() {
 setInterval(() => {
     counter = 0;
 }, 30000);
+
+// ---------- App version check (test) ----------
+const LATEST_APP_VERSION = '1.0.12';
+const APP_STORE_URLS = {
+	ios: 'https://apps.apple.com/nl/app/qtickets-scanner/id1639351419',
+	android: 'https://play.google.com/store/apps/details?id=nl.qtickets.qticketsscan'
+};
+
+// Vergelijk versies als getallen: -1 als a < b, 0 als gelijk, 1 als a > b
+// '1.0.9' < '1.0.12' (als string zou dat andersom zijn)
+function compareVersions(a, b) {
+	const pa = String(a).trim().split('.').map(p => parseInt(p, 10) || 0);
+	const pb = String(b).trim().split('.').map(p => parseInt(p, 10) || 0);
+	const len = Math.max(pa.length, pb.length);
+	for (let i = 0; i < len; i++) {
+		const x = pa[i] || 0;
+		const y = pb[i] || 0;
+		if (x < y) return -1;
+		if (x > y) return 1;
+	}
+	return 0;
+}
+
+function checkAppVersion() {
+	const obj = {
+	  Request: {
+		RequestActionName: "checkversion",
+		MainData: {
+		  pv1: "val1"
+		},
+		PersistentVars : {
+		  Dummy: "var1"
+		}
+	  }
+	};
+	sendToDotNet(JSON.stringify(obj));
+}
+
+function handleAppVersion(header, showWhenUpToDate) {
+	if (!header || !header.Version) {
+		if (showWhenUpToDate) alert('No version found in response');
+		return;
+	}
+	if (compareVersions(header.Version, LATEST_APP_VERSION) < 0) {
+		showUpdatePopup(header.Version, header.DeviceOS);
+	}
+	else if (showWhenUpToDate) {
+		alert('App is up to date (version ' + header.Version + ', latest ' + LATEST_APP_VERSION + ')');
+	}
+}
+
+function showUpdatePopup(currentVersion, deviceOS) {
+	const os = String(deviceOS || '').toLowerCase();
+	// onbekend OS: beide knoppen tonen
+	document.getElementById('updateAppBtnIos').style.display = (os == 'android') ? 'none' : 'inline-block';
+	document.getElementById('updateAppBtnAndroid').style.display = (os == 'ios') ? 'none' : 'inline-block';
+	document.getElementById('updateAppVersions').textContent = 'Your version: ' + currentVersion + ' - latest version: ' + LATEST_APP_VERSION;
+	bootstrap.Modal.getOrCreateInstance(document.getElementById('updateAppModal')).show();
+}
+
+function openAppStore(os) {
+	bootstrap.Modal.getOrCreateInstance(document.getElementById('updateAppModal')).hide();
+	sendToDotNet('openurl_' + APP_STORE_URLS[os]);
+}
+
+// Test zonder .NET: simuleer een response met een zelfgekozen versie/OS
+function testAppVersionPopup() {
+	const v = prompt('Simulate app version:', '1.0.0');
+	if (v === null) return;
+	const os = prompt('Simulate DeviceOS (iOS / Android):', 'iOS');
+	if (os === null) return;
+	handleAppVersion({ RequestActionName: 'checkversion', Version: v, DeviceOS: os }, true);
+}
+
+// Haak in op receiveFromDotNet (appafter.js) zonder dat bestand aan te passen
+const receiveFromDotNetOriginal = receiveFromDotNet;
+receiveFromDotNet = function (msg) {
+	try {
+		const obj = JSON.parse(msg);
+		if (obj.Response.Header.RequestActionName == 'checkversion') {
+			handleAppVersion(obj.Response.Header, true);
+			return;
+		}
+	} catch (e) {
+		//alert("Parse fout:\n" + e.message);
+	}
+	receiveFromDotNetOriginal(msg);
+};
+// ---------- App version check End ----------
 
 </script>
 </body>
