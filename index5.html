@@ -267,7 +267,11 @@ setInterval(() => {
 }, 30000);
 
 // ---------- App version check (test) ----------
-const LATEST_APP_VERSION = '1.0.12';
+// Nieuwste versie in de store, per OS (sleutel = DeviceOS in kleine letters)
+const LATEST_APP_VERSIONS = {
+	ios: '1.0.12',
+	android: '1.0.13'
+};
 const APP_STORE_URLS = {
 	ios: 'https://apps.apple.com/nl/app/de-duystere-markt/id6752832941',
 	android: 'https://play.google.com/store/apps/details?id=nl.qticketseventapp.ddm'
@@ -308,20 +312,24 @@ function handleAppVersion(header, showWhenUpToDate) {
 		if (showWhenUpToDate) alert('No version found in response');
 		return;
 	}
-	if (compareVersions(header.Version, LATEST_APP_VERSION) < 0) {
-		showUpdatePopup(header.Version, header.DeviceOS);
+	const os = String(header.DeviceOS || '').toLowerCase();
+	const latest = LATEST_APP_VERSIONS[os];
+	if (!latest) {
+		if (showWhenUpToDate) alert('Unknown DeviceOS: ' + header.DeviceOS);
+		return;
+	}
+	if (compareVersions(header.Version, latest) < 0) {
+		showUpdatePopup(header.Version, latest, os);
 	}
 	else if (showWhenUpToDate) {
-		alert('App is up to date (version ' + header.Version + ', latest ' + LATEST_APP_VERSION + ')');
+		alert('App is up to date (version ' + header.Version + ', latest ' + latest + ' for ' + header.DeviceOS + ')');
 	}
 }
 
-function showUpdatePopup(currentVersion, deviceOS) {
-	const os = String(deviceOS || '').toLowerCase();
-	// onbekend OS: beide knoppen tonen
-	document.getElementById('updateAppBtnIos').style.display = (os == 'android') ? 'none' : 'inline-block';
-	document.getElementById('updateAppBtnAndroid').style.display = (os == 'ios') ? 'none' : 'inline-block';
-	document.getElementById('updateAppVersions').textContent = 'Your version: ' + currentVersion + ' - latest version: ' + LATEST_APP_VERSION;
+function showUpdatePopup(currentVersion, latestVersion, os) {
+	document.getElementById('updateAppBtnIos').style.display = (os == 'ios') ? 'inline-block' : 'none';
+	document.getElementById('updateAppBtnAndroid').style.display = (os == 'android') ? 'inline-block' : 'none';
+	document.getElementById('updateAppVersions').textContent = 'Your version: ' + currentVersion + ' - latest version: ' + latestVersion;
 	bootstrap.Modal.getOrCreateInstance(document.getElementById('updateAppModal')).show();
 }
 
