@@ -207,8 +207,30 @@ No market. Music only.<br>
 		</div>    
 	</div>
 	<!-- Page Content End-->
-	
-</div>    
+
+	<!-- Update popup -->
+	<div class="modal fade" id="updateAppModal" tabindex="-1" aria-hidden="true">
+		<div class="modal-dialog modal-dialog-centered">
+			<div class="modal-content" style="border: 1px solid #e0a200; border-radius: 12px;">
+				<div class="modal-header">
+					<h5 class="modal-title">Update available</h5>
+					<button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close"></button>
+				</div>
+				<div class="modal-body">
+					<p>A new version of this app is available. Please update the app to get the latest features and fixes.</p>
+					<p id="updateAppVersions" style="font-size: 0.8rem; opacity: 0.7;"></p>
+				</div>
+				<div class="modal-footer">
+					<button type="button" class="btn" style="background-color: transparent; border: 1px solid var(--primary); color: var(--primary);" data-bs-dismiss="modal">Later</button>
+					<a id="updateAppBtnIos" href="javascript:openAppStore('ios');" class="btn btn-primary" style="display: none;">Update in App Store</a>
+					<a id="updateAppBtnAndroid" href="javascript:openAppStore('android');" class="btn btn-primary" style="display: none;">Update in Google Play</a>
+				</div>
+			</div>
+		</div>
+	</div>
+	<!-- Update popup End-->
+
+</div>
 
 <!--**********************************
     Scripts
@@ -605,6 +627,91 @@ No market. Music only.<br>
 }(jQuery));
 
 
+</script>
+<!-- app version check script -->
+<script>
+// ---------- App version check ----------
+// Nieuwste versie in de store, per OS (sleutel = DeviceOS in kleine letters)
+const LATEST_APP_VERSIONS = {
+	ios: '1.0.12',
+	android: '1.0.13'
+};
+const APP_STORE_URLS = {
+	ios: 'https://apps.apple.com/nl/app/de-duystere-markt/id6752832941',
+	android: 'https://play.google.com/store/apps/details?id=nl.qticketseventapp.ddm'
+};
+
+// Vergelijk versies als getallen: -1 als a < b, 0 als gelijk, 1 als a > b
+// '1.0.9' < '1.0.12' (als string zou dat andersom zijn)
+function compareVersions(a, b) {
+	const pa = String(a).trim().split('.').map(p => parseInt(p, 10) || 0);
+	const pb = String(b).trim().split('.').map(p => parseInt(p, 10) || 0);
+	const len = Math.max(pa.length, pb.length);
+	for (let i = 0; i < len; i++) {
+		const x = pa[i] || 0;
+		const y = pb[i] || 0;
+		if (x < y) return -1;
+		if (x > y) return 1;
+	}
+	return 0;
+}
+
+function checkAppVersion() {
+	const obj = {
+	  Request: {
+		RequestActionName: "checkversion",
+		MainData: {
+		  pv1: "val1"
+		},
+		PersistentVars : {
+		  Dummy: "var1"
+		}
+	  }
+	};
+	sendToDotNet(JSON.stringify(obj));
+}
+
+// Alleen bij een lagere versie iets tonen; up-to-date, geen versie of onbekend OS = stil
+function handleAppVersion(header) {
+	if (!header || !header.Version) return;
+	const os = String(header.DeviceOS || '').toLowerCase();
+	const latest = LATEST_APP_VERSIONS[os];
+	if (!latest) return;
+	if (compareVersions(header.Version, latest) < 0) {
+		showUpdatePopup(header.Version, latest, os);
+	}
+}
+
+function showUpdatePopup(currentVersion, latestVersion, os) {
+	document.getElementById('updateAppBtnIos').style.display = (os == 'ios') ? 'inline-block' : 'none';
+	document.getElementById('updateAppBtnAndroid').style.display = (os == 'android') ? 'inline-block' : 'none';
+	document.getElementById('updateAppVersions').textContent = 'Your version: ' + currentVersion + ' - latest version: ' + latestVersion;
+	bootstrap.Modal.getOrCreateInstance(document.getElementById('updateAppModal')).show();
+}
+
+function openAppStore(os) {
+	bootstrap.Modal.getOrCreateInstance(document.getElementById('updateAppModal')).hide();
+	sendToDotNet('openurl_' + APP_STORE_URLS[os]);
+}
+
+// Haak in op receiveFromDotNet (appafter.js) zonder dat bestand aan te passen
+const receiveFromDotNetOriginal = receiveFromDotNet;
+receiveFromDotNet = function (msg) {
+	try {
+		const obj = JSON.parse(msg);
+		if (obj.Response.Header.RequestActionName == 'checkversion') {
+			handleAppVersion(obj.Response.Header);
+			return;
+		}
+	} catch (e) {
+		//alert("Parse fout:\n" + e.message);
+	}
+	receiveFromDotNetOriginal(msg);
+};
+
+// Bij het laden van de pagina één keer controleren
+$(document).ready(checkAppVersion);
+// ---------- App version check End ----------
 </script>
 </body>
 </html>
