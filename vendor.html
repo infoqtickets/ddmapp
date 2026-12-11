@@ -198,11 +198,11 @@
   }
 ,  {
     "id": 271,
-    "name": "",
-    "websiteurl": "",
-    "country": "",
-    "description": "",
-    "picture": ""
+    "name": "Gorghor One",
+    "websiteurl": "https://www.instagram.com/gorghor.one?bqrl=dWg3dHd3N3VyaTU0",
+    "country": "France",
+    "description": "GORGHOR ONE<br><br>Creator of chimeras and fantastical creatures, Gorghor One combines taxidermy, bones, casts and resin to bring hybrid beings and unique curiosities to life.<br><br>A strange and fascinating universe, somewhere between a cabinet of curiosities and a fantasy bestiary.<br><br>Come and discover our creations at our stand!",
+    "picture": "A5D14A9C7D827088_GDDM2609_field5.jpg"
   }
 ,  {
     "id": 272,
@@ -870,10 +870,10 @@
   }
 ,  {
     "id": 377,
-    "name": "Natur.������������������.Lien - Kabinet dier.en.art(s)",
+    "name": "Natur.a.Lien - Kabinet dier.en.art(s)",
     "websiteurl": "",
     "country": "Belgium",
-    "description": "I primarily offer animal skulls. They are perfectly clean and complete���������������������������that is my guarantee. No lingering odors or discoloration. I bring a wide selection, including various dog breeds, cats, rabbits, guinea pigs, chinchillas, foxes, raccoons, wild boars, and even reptiles. In addition, I offer a range of hides���������������������������all tanned by me personally���������������������������as well as human X-rays, framed antique animal prints, and vintage educational wall charts featuring animals.",
+    "description": "I primarily offer animal skulls. They are perfectly clean and complete, that is my guarantee. No lingering odors or discoloration. I bring a wide selection, including various dog breeds, cats, rabbits, guinea pigs, chinchillas, foxes, raccoons, wild boars, and even reptiles. In addition, I offer a range of hides, all tanned by me personally, as well as human X-rays, framed antique animal prints, and vintage educational wall charts featuring animals.",
     "picture": "A5D14A9C7D827088_B6F27C19E68EB733_field5.jpg"
   }
 ,  {
@@ -1230,6 +1230,32 @@
   }
 
 ];
+
+	// URLFIX: maak van een slordig ingevulde website een bruikbare url, of '' als het geen url is
+	//   "Www.facebook.com/QLeather"   -> "https://www.facebook.com/QLeather"
+	//   "Taranartos.be"               -> "https://taranartos.be"
+	//   "HTTPS://www.wckdmoments.be"  -> "https://www.wckdmoments.be"
+	//   "@der_fliegengott", "Instagram" -> ''  (geen link)
+	function normalizeWebsiteUrl(url) {
+		let u = String(url || '').trim();
+		if (u === '') return '';
+		// meerdere urls achter elkaar ingevuld: de eerste gebruiken
+		u = u.split(/\s+/)[0];
+		let scheme = 'https://';
+		const m = u.match(/^(https?):\/\//i);
+		if (m) {
+			scheme = m[1].toLowerCase() + '://';
+			u = u.substring(m[0].length);
+		}
+		// host = alles tot de eerste / ? of #; moet een punt bevatten en mag geen spaties of @ hebben
+		const slash = u.search(/[\/?#]/);
+		let host = slash === -1 ? u : u.substring(0, slash);
+		const rest = slash === -1 ? '' : u.substring(slash);
+		if (!/^[a-z0-9.-]+\.[a-z]{2,}(:\d+)?$/i.test(host)) return '';
+		host = host.toLowerCase();
+		return scheme + host + rest;
+	}
+
 	const params = new URLSearchParams(window.location.search);
 	const selectedid = Number(params.get("id")); 
 
@@ -1241,8 +1267,25 @@
 		alert('vendor not found');
 	}
 	else {
-		let safeUrl = vendor.websiteurl.replace(/_/g, "%255F");
-		
+		// URLFIX: zet slordig ingevulde website-urls recht (false = oude werking)
+		const USE_URLFIX = true;
+		let websiteHtml = '';
+		if (USE_URLFIX) {
+			const fixedUrl = normalizeWebsiteUrl(vendor.websiteurl);
+			if (fixedUrl) {
+				let safeUrl = fixedUrl.replace(/_/g, "%255F").replace(/'/g, "%27");
+				websiteHtml = `<a href="javascript:sendToDotNet('openurl_${safeUrl}');">${vendor.websiteurl}</a>`;
+			}
+			else {
+				// geen bruikbare url (bijv. "@der_fliegengott" of "Instagram"): tekst tonen zonder link
+				websiteHtml = vendor.websiteurl;
+			}
+		}
+		else {
+			let safeUrl = vendor.websiteurl.replace(/_/g, "%255F");
+			websiteHtml = `<a href="javascript:sendToDotNet('openurl_${safeUrl}');">${vendor.websiteurl}</a>`;
+		}
+
 		divEl.innerHTML = `
 		        <div class="content-body fb">
 			<div class="dz-banner-heading">
@@ -1268,7 +1311,7 @@
                         </a>
                         <div class="ms-3">
                             <p class="mb-2">Website</p>    
-                            <h6><a href="javascript:sendToDotNet('openurl_${safeUrl}');">${vendor.websiteurl}</a></h6>    
+                            <h6>${websiteHtml}</h6>
                         </div>
                     </li>
                 </ul>
