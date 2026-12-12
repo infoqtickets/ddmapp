@@ -1,5 +1,21 @@
 ﻿[
 	{
+		"Key": "57",
+		"TargetOS": "android,ios",
+		"PushType": "serverpush",
+		"DateFormat": "yyyy-MM-dd HH:mm:ss",
+		"CreateDate": "2026-12-12 18:35:19",
+		"Title": "The Fifth Alliance @ Rising stage",
+		"Description": "Blacked doom / postblackmetal from Breda The Fifth Alliance will perform soon @ 18:45 at the Rising stage",
+		"CreateLocalPush": "false",
+		"NotifyDate": "2026-12-12 18:35:19",
+		"ExtraData": "",
+		"ActionOnClick": "",
+		"VisibleInList": "true",
+		"VisibleInListFrom": "2026-12-12 18:35:19",
+		"VisibleInListTo": "2027-02-10 18:35:19"
+	},
+	{
 		"Key": "56",
 		"TargetOS": "android,ios",
 		"PushType": "serverpush",
@@ -462,21 +478,5 @@
 		"VisibleInList": "true",
 		"VisibleInListFrom": "2025-12-14 16:20:21",
 		"VisibleInListTo": "2026-02-12 16:20:21"
-	},
-	{
-		"Key": "27",
-		"TargetOS": "android,ios",
-		"PushType": "serverpush",
-		"DateFormat": "yyyy-MM-dd HH:mm:ss",
-		"CreateDate": "2025-12-14 16:07:16",
-		"Title": "Extreme sideshow 18+",
-		"Description": "Extreme sideshow 18+ will perform soon at the Extreme stage @ 16:20h",
-		"CreateLocalPush": "false",
-		"NotifyDate": "2025-12-14 16:07:16",
-		"ExtraData": "",
-		"ActionOnClick": "",
-		"VisibleInList": "true",
-		"VisibleInListFrom": "2025-12-14 16:07:16",
-		"VisibleInListTo": "2026-02-12 16:07:16"
 	}
 ]
