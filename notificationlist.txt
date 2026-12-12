@@ -1,5 +1,21 @@
 ﻿[
 	{
+		"Key": "55",
+		"TargetOS": "android,ios",
+		"PushType": "serverpush",
+		"DateFormat": "yyyy-MM-dd HH:mm:ss",
+		"CreateDate": "2026-12-12 16:50:54",
+		"Title": "Cesar Sun @ Rising stage",
+		"Description": "Cesar Sun will perform soon @ 17:00 at the Rising stage",
+		"CreateLocalPush": "false",
+		"NotifyDate": "2026-12-12 16:50:54",
+		"ExtraData": "",
+		"ActionOnClick": "",
+		"VisibleInList": "true",
+		"VisibleInListFrom": "2026-12-12 16:50:54",
+		"VisibleInListTo": "2027-02-10 16:50:54"
+	},
+	{
 		"Key": "54",
 		"TargetOS": "android,ios",
 		"PushType": "serverpush",
@@ -462,21 +478,5 @@
 		"VisibleInList": "true",
 		"VisibleInListFrom": "2025-12-14 15:21:36",
 		"VisibleInListTo": "2026-02-12 15:21:36"
-	},
-	{
-		"Key": "25",
-		"TargetOS": "android,ios",
-		"PushType": "serverpush",
-		"DateFormat": "yyyy-MM-dd HH:mm:ss",
-		"CreateDate": "2025-12-14 15:10:30",
-		"Title": "Gnome",
-		"Description": "Gnome will perform at the Main stage @ 15:20h",
-		"CreateLocalPush": "false",
-		"NotifyDate": "2025-12-14 15:10:30",
-		"ExtraData": "",
-		"ActionOnClick": "",
-		"VisibleInList": "true",
-		"VisibleInListFrom": "2025-12-14 15:10:30",
-		"VisibleInListTo": "2026-02-12 15:10:30"
 	}
 ]
