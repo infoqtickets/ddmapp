@@ -1,5 +1,21 @@
 ﻿[
 	{
+		"Key": "54",
+		"TargetOS": "android,ios",
+		"PushType": "serverpush",
+		"DateFormat": "yyyy-MM-dd HH:mm:ss",
+		"CreateDate": "2026-12-12 16:35:47",
+		"Title": "The Pain Theatre @ Extreme stage",
+		"Description": "The Pain Theatre will perform soon @ 16:45 at the Extreme stage. Not for the fainthearted.",
+		"CreateLocalPush": "false",
+		"NotifyDate": "2026-12-12 16:35:47",
+		"ExtraData": "",
+		"ActionOnClick": "",
+		"VisibleInList": "true",
+		"VisibleInListFrom": "2026-12-12 16:35:47",
+		"VisibleInListTo": "2027-02-10 16:35:47"
+	},
+	{
 		"Key": "53",
 		"TargetOS": "android,ios",
 		"PushType": "serverpush",
@@ -462,21 +478,5 @@
 		"VisibleInList": "true",
 		"VisibleInListFrom": "2025-12-14 15:10:30",
 		"VisibleInListTo": "2026-02-12 15:10:30"
-	},
-	{
-		"Key": "24",
-		"TargetOS": "android,ios",
-		"PushType": "serverpush",
-		"DateFormat": "yyyy-MM-dd HH:mm:ss",
-		"CreateDate": "2025-12-14 14:47:56",
-		"Title": "Marcopunk",
-		"Description": "Marcopunk will perform at the Indoor stage @ 15:00h",
-		"CreateLocalPush": "false",
-		"NotifyDate": "2025-12-14 14:47:56",
-		"ExtraData": "",
-		"ActionOnClick": "",
-		"VisibleInList": "true",
-		"VisibleInListFrom": "2025-12-14 14:47:56",
-		"VisibleInListTo": "2026-02-12 14:47:56"
 	}
 ]
