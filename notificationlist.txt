@@ -1,5 +1,21 @@
 ﻿[
 	{
+		"Key": "53",
+		"TargetOS": "android,ios",
+		"PushType": "serverpush",
+		"DateFormat": "yyyy-MM-dd HH:mm:ss",
+		"CreateDate": "2026-12-12 15:40:52",
+		"Title": "Myrgon @ Ritual stage",
+		"Description": "Myrgon will perform soon @ 15:45 at the Ritual stage",
+		"CreateLocalPush": "false",
+		"NotifyDate": "2026-12-12 15:40:52",
+		"ExtraData": "",
+		"ActionOnClick": "",
+		"VisibleInList": "true",
+		"VisibleInListFrom": "2026-12-12 15:40:52",
+		"VisibleInListTo": "2027-02-10 15:40:52"
+	},
+	{
 		"Key": "52",
 		"TargetOS": "android,ios",
 		"PushType": "serverpush",
@@ -462,21 +478,5 @@
 		"VisibleInList": "true",
 		"VisibleInListFrom": "2025-12-14 14:47:56",
 		"VisibleInListTo": "2026-02-12 14:47:56"
-	},
-	{
-		"Key": "23",
-		"TargetOS": "android,ios",
-		"PushType": "serverpush",
-		"DateFormat": "yyyy-MM-dd HH:mm:ss",
-		"CreateDate": "2025-12-14 14:20:08",
-		"Title": "Free seminar",
-		"Description": "The free seminar Death, essential for life will begin soon at the Auditorium @ 14:30h",
-		"CreateLocalPush": "false",
-		"NotifyDate": "2025-12-14 14:20:08",
-		"ExtraData": "",
-		"ActionOnClick": "",
-		"VisibleInList": "true",
-		"VisibleInListFrom": "2025-12-14 14:20:08",
-		"VisibleInListTo": "2026-02-12 14:20:08"
 	}
 ]
