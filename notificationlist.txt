@@ -1,5 +1,21 @@
 ﻿[
 	{
+		"Key": "58",
+		"TargetOS": "android,ios",
+		"PushType": "serverpush",
+		"DateFormat": "yyyy-MM-dd HH:mm:ss",
+		"CreateDate": "2026-12-12 18:50:27",
+		"Title": "Suspension Lecture @ Extreme stage",
+		"Description": "Get a lesson in suspension. Performance will start @ 19:00 at the Extreme stage",
+		"CreateLocalPush": "false",
+		"NotifyDate": "2026-12-12 18:50:27",
+		"ExtraData": "",
+		"ActionOnClick": "",
+		"VisibleInList": "true",
+		"VisibleInListFrom": "2026-12-12 18:50:27",
+		"VisibleInListTo": "2027-02-10 18:50:27"
+	},
+	{
 		"Key": "57",
 		"TargetOS": "android,ios",
 		"PushType": "serverpush",
@@ -462,21 +478,5 @@
 		"VisibleInList": "true",
 		"VisibleInListFrom": "2025-12-14 16:47:57",
 		"VisibleInListTo": "2026-02-12 16:47:57"
-	},
-	{
-		"Key": "28",
-		"TargetOS": "android,ios",
-		"PushType": "serverpush",
-		"DateFormat": "yyyy-MM-dd HH:mm:ss",
-		"CreateDate": "2025-12-14 16:20:21",
-		"Title": "Marcopunk",
-		"Description": "Marcopunk will perform soon at the Indoor stage @ 16:30h",
-		"CreateLocalPush": "false",
-		"NotifyDate": "2025-12-14 16:20:21",
-		"ExtraData": "",
-		"ActionOnClick": "",
-		"VisibleInList": "true",
-		"VisibleInListFrom": "2025-12-14 16:20:21",
-		"VisibleInListTo": "2026-02-12 16:20:21"
 	}
 ]
