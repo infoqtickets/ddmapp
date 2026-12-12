@@ -1,5 +1,21 @@
 ﻿[
 	{
+		"Key": "60",
+		"TargetOS": "android,ios",
+		"PushType": "serverpush",
+		"DateFormat": "yyyy-MM-dd HH:mm:ss",
+		"CreateDate": "2026-12-12 20:20:46",
+		"Title": "Krampus Naughty Kids Experience @ Ritual stage",
+		"Description": "Directly following the Krampus show, see the Krampus Naughty Kids Experience @ 20:30 at the Ritual stage",
+		"CreateLocalPush": "false",
+		"NotifyDate": "2026-12-12 20:20:46",
+		"ExtraData": "",
+		"ActionOnClick": "",
+		"VisibleInList": "true",
+		"VisibleInListFrom": "2026-12-12 20:20:46",
+		"VisibleInListTo": "2027-02-10 20:20:46"
+	},
+	{
 		"Key": "59",
 		"TargetOS": "android,ios",
 		"PushType": "serverpush",
@@ -462,21 +478,5 @@
 		"VisibleInList": "true",
 		"VisibleInListFrom": "2026-05-03 15:28:33",
 		"VisibleInListTo": "2026-07-02 15:28:33"
-	},
-	{
-		"Key": "30",
-		"TargetOS": "android,ios",
-		"PushType": "serverpush",
-		"DateFormat": "yyyy-MM-dd HH:mm:ss",
-		"CreateDate": "2025-12-14 18:49:55",
-		"Title": "Thank you!",
-		"Description": "We would like to thank you for an other wonderful Duystere Markt edition. See you in May in Eindhoven",
-		"CreateLocalPush": "false",
-		"NotifyDate": "2025-12-14 18:49:55",
-		"ExtraData": "",
-		"ActionOnClick": "",
-		"VisibleInList": "true",
-		"VisibleInListFrom": "2025-12-14 18:49:55",
-		"VisibleInListTo": "2026-02-12 18:49:55"
 	}
 ]
