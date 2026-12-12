@@ -1,5 +1,21 @@
 ﻿[
 	{
+		"Key": "61",
+		"TargetOS": "android,ios",
+		"PushType": "serverpush",
+		"DateFormat": "yyyy-MM-dd HH:mm:ss",
+		"CreateDate": "2026-12-12 20:35:53",
+		"Title": "Hedonist @ Rising stage",
+		"Description": "The final show. Hedonist will perform one more time, only for De Duystere Markt @ 20:45 at the Rising stage. So be there for their last show",
+		"CreateLocalPush": "false",
+		"NotifyDate": "2026-12-12 20:35:53",
+		"ExtraData": "",
+		"ActionOnClick": "",
+		"VisibleInList": "true",
+		"VisibleInListFrom": "2026-12-12 20:35:53",
+		"VisibleInListTo": "2027-02-10 20:35:53"
+	},
+	{
 		"Key": "60",
 		"TargetOS": "android,ios",
 		"PushType": "serverpush",
@@ -462,21 +478,5 @@
 		"VisibleInList": "true",
 		"VisibleInListFrom": "2026-05-03 16:50:27",
 		"VisibleInListTo": "2026-07-02 16:50:27"
-	},
-	{
-		"Key": "31",
-		"TargetOS": "android,ios",
-		"PushType": "serverpush",
-		"DateFormat": "yyyy-MM-dd HH:mm:ss",
-		"CreateDate": "2026-05-03 15:28:33",
-		"Title": "Ak'chamel now playing at Mainstage",
-		"Description": "Ak'chamel, the crazed and sunchalked bones of the vanished herds is now playing at the mainstage. You don't want to miss this",
-		"CreateLocalPush": "false",
-		"NotifyDate": "2026-05-03 15:28:33",
-		"ExtraData": "",
-		"ActionOnClick": "",
-		"VisibleInList": "true",
-		"VisibleInListFrom": "2026-05-03 15:28:33",
-		"VisibleInListTo": "2026-07-02 15:28:33"
 	}
 ]
