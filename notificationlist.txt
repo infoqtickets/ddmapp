@@ -1,5 +1,21 @@
 ﻿[
 	{
+		"Key": "67",
+		"TargetOS": "android,ios",
+		"PushType": "serverpush",
+		"DateFormat": "yyyy-MM-dd HH:mm:ss",
+		"CreateDate": "2026-12-13 14:35:22",
+		"Title": "Teardrinker @ Rising stage",
+		"Description": "Anger, resistance anf hope, an intense mix of post-hardcore, screamo and black metal. Teardrinker will perform soon @ 14:45 at the Rising stage",
+		"CreateLocalPush": "false",
+		"NotifyDate": "2026-12-13 14:35:22",
+		"ExtraData": "",
+		"ActionOnClick": "",
+		"VisibleInList": "true",
+		"VisibleInListFrom": "2026-12-13 14:35:22",
+		"VisibleInListTo": "2027-02-11 14:35:22"
+	},
+	{
 		"Key": "66",
 		"TargetOS": "android,ios",
 		"PushType": "serverpush",
@@ -462,21 +478,5 @@
 		"VisibleInList": "true",
 		"VisibleInListFrom": "2026-09-26 15:00:44",
 		"VisibleInListTo": "2026-11-25 15:00:44"
-	},
-	{
-		"Key": "37",
-		"TargetOS": "android,ios",
-		"PushType": "serverpush",
-		"DateFormat": "yyyy-MM-dd HH:mm:ss",
-		"CreateDate": "2026-09-26 14:34:02",
-		"Title": "DARE TO TASTE",
-		"Description": "Taste our brand-new hot sauce! Ask for a sample at our catering area or visit the stand of ’t Piekuurtje. Don’t be afraid, it’s not to hot!",
-		"CreateLocalPush": "false",
-		"NotifyDate": "2026-09-26 14:34:02",
-		"ExtraData": "",
-		"ActionOnClick": "",
-		"VisibleInList": "true",
-		"VisibleInListFrom": "2026-09-26 14:34:02",
-		"VisibleInListTo": "2026-11-25 14:34:02"
 	}
 ]
