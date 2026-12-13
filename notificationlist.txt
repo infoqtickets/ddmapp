@@ -1,5 +1,21 @@
 ﻿[
 	{
+		"Key": "62",
+		"TargetOS": "android,ios",
+		"PushType": "serverpush",
+		"DateFormat": "yyyy-MM-dd HH:mm:ss",
+		"CreateDate": "2026-12-13 11:07:40",
+		"Title": "WELCOME TO DE DUYSTERE MARKT 🖤",
+		"Description": "Whether you’re already exploring or still on your way: welcome to De Duystere Markt Genk. Have a wonderful day!",
+		"CreateLocalPush": "false",
+		"NotifyDate": "2026-12-13 11:07:40",
+		"ExtraData": "",
+		"ActionOnClick": "",
+		"VisibleInList": "true",
+		"VisibleInListFrom": "2026-12-13 11:07:40",
+		"VisibleInListTo": "2027-02-11 11:07:40"
+	},
+	{
 		"Key": "61",
 		"TargetOS": "android,ios",
 		"PushType": "serverpush",
@@ -462,21 +478,5 @@
 		"VisibleInList": "true",
 		"VisibleInListFrom": "2026-09-25 18:00:24",
 		"VisibleInListTo": "2026-11-24 18:00:24"
-	},
-	{
-		"Key": "32",
-		"TargetOS": "android,ios",
-		"PushType": "serverpush",
-		"DateFormat": "yyyy-MM-dd HH:mm:ss",
-		"CreateDate": "2026-05-03 16:50:27",
-		"Title": "Last band: Sowulo will be playing at the Mainstage @ 17:00h",
-		"Description": "Sowulo is the evocative musical work of Faber Horbach, blending the spiritual philosophy of ancient Northern Europe with the continuous cycles of the universe",
-		"CreateLocalPush": "false",
-		"NotifyDate": "2026-05-03 16:50:27",
-		"ExtraData": "",
-		"ActionOnClick": "",
-		"VisibleInList": "true",
-		"VisibleInListFrom": "2026-05-03 16:50:27",
-		"VisibleInListTo": "2026-07-02 16:50:27"
 	}
 ]
