@@ -1,5 +1,21 @@
 ﻿[
 	{
+		"Key": "63",
+		"TargetOS": "android,ios",
+		"PushType": "serverpush",
+		"DateFormat": "yyyy-MM-dd HH:mm:ss",
+		"CreateDate": "2026-12-13 11:50:13",
+		"Title": "Myrgon @ Ritual stage",
+		"Description": "Myrgon will perform soon @ 12:00 at the Ritual stage",
+		"CreateLocalPush": "false",
+		"NotifyDate": "2026-12-13 11:50:13",
+		"ExtraData": "",
+		"ActionOnClick": "",
+		"VisibleInList": "true",
+		"VisibleInListFrom": "2026-12-13 11:50:13",
+		"VisibleInListTo": "2027-02-11 11:50:13"
+	},
+	{
 		"Key": "62",
 		"TargetOS": "android,ios",
 		"PushType": "serverpush",
@@ -462,21 +478,5 @@
 		"VisibleInList": "true",
 		"VisibleInListFrom": "2026-09-26 12:00:11",
 		"VisibleInListTo": "2026-11-25 12:00:11"
-	},
-	{
-		"Key": "33",
-		"TargetOS": "android,ios",
-		"PushType": "serverpush",
-		"DateFormat": "yyyy-MM-dd HH:mm:ss",
-		"CreateDate": "2026-09-25 18:00:24",
-		"Title": "THIS WEEKEND: DDM ROESELARE",
-		"Description": "Are you coming to De Duystere Markt Roesalere? Sunday tickets still available.",
-		"CreateLocalPush": "false",
-		"NotifyDate": "2026-09-25 18:00:24",
-		"ExtraData": "",
-		"ActionOnClick": "",
-		"VisibleInList": "true",
-		"VisibleInListFrom": "2026-09-25 18:00:24",
-		"VisibleInListTo": "2026-11-24 18:00:24"
 	}
 ]
