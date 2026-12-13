@@ -1,5 +1,21 @@
 ﻿[
 	{
+		"Key": "71",
+		"TargetOS": "android,ios",
+		"PushType": "serverpush",
+		"DateFormat": "yyyy-MM-dd HH:mm:ss",
+		"CreateDate": "2026-12-13 16:40:58",
+		"Title": "Krampus Naughty Kids Experience @ Ritual stage",
+		"Description": "Directly following the Krampus show, see the Krampus Naughty Kids Experience @ 16:45 at the Ritual stage",
+		"CreateLocalPush": "false",
+		"NotifyDate": "2026-12-13 16:40:58",
+		"ExtraData": "",
+		"ActionOnClick": "",
+		"VisibleInList": "true",
+		"VisibleInListFrom": "2026-12-13 16:40:58",
+		"VisibleInListTo": "2027-02-11 16:40:58"
+	},
+	{
 		"Key": "70",
 		"TargetOS": "android,ios",
 		"PushType": "serverpush",
@@ -462,21 +478,5 @@
 		"VisibleInList": "true",
 		"VisibleInListFrom": "2026-09-26 18:30:39",
 		"VisibleInListTo": "2026-11-25 18:30:39"
-	},
-	{
-		"Key": "41",
-		"TargetOS": "android,ios",
-		"PushType": "serverpush",
-		"DateFormat": "yyyy-MM-dd HH:mm:ss",
-		"CreateDate": "2026-09-26 17:20:34",
-		"Title": "MYRGON — 17:30",
-		"Description": "Myrgon takes the stage at 17:30. Make your way to the stage and don’t miss it.",
-		"CreateLocalPush": "false",
-		"NotifyDate": "2026-09-26 17:20:34",
-		"ExtraData": "",
-		"ActionOnClick": "",
-		"VisibleInList": "true",
-		"VisibleInListFrom": "2026-09-26 17:20:34",
-		"VisibleInListTo": "2026-11-25 17:20:34"
 	}
 ]
