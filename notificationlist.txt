@@ -1,5 +1,21 @@
 ﻿[
 	{
+		"Key": "68",
+		"TargetOS": "android,ios",
+		"PushType": "serverpush",
+		"DateFormat": "yyyy-MM-dd HH:mm:ss",
+		"CreateDate": "2026-12-13 15:05:41",
+		"Title": "Suspension Lecture @ Extreme stage",
+		"Description": "Get a lesson in suspension. Performance will start @ 15:15 at the Extreme stage",
+		"CreateLocalPush": "false",
+		"NotifyDate": "2026-12-13 15:05:41",
+		"ExtraData": "",
+		"ActionOnClick": "",
+		"VisibleInList": "true",
+		"VisibleInListFrom": "2026-12-13 15:05:41",
+		"VisibleInListTo": "2027-02-11 15:05:41"
+	},
+	{
 		"Key": "67",
 		"TargetOS": "android,ios",
 		"PushType": "serverpush",
@@ -462,21 +478,5 @@
 		"VisibleInList": "true",
 		"VisibleInListFrom": "2026-09-26 15:30:04",
 		"VisibleInListTo": "2026-11-25 15:30:04"
-	},
-	{
-		"Key": "38",
-		"TargetOS": "android,ios",
-		"PushType": "serverpush",
-		"DateFormat": "yyyy-MM-dd HH:mm:ss",
-		"CreateDate": "2026-09-26 15:00:44",
-		"Title": "HELP US BUILD A SWARM OF FREAKS",
-		"Description": "Paint your own strange little doll head and add it to our growing swarm. Free to join throughout the event.",
-		"CreateLocalPush": "false",
-		"NotifyDate": "2026-09-26 15:00:44",
-		"ExtraData": "",
-		"ActionOnClick": "",
-		"VisibleInList": "true",
-		"VisibleInListFrom": "2026-09-26 15:00:44",
-		"VisibleInListTo": "2026-11-25 15:00:44"
 	}
 ]
