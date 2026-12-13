@@ -1,5 +1,21 @@
 ﻿[
 	{
+		"Key": "69",
+		"TargetOS": "android,ios",
+		"PushType": "serverpush",
+		"DateFormat": "yyyy-MM-dd HH:mm:ss",
+		"CreateDate": "2026-12-13 16:05:36",
+		"Title": "Krampus show @ Ritual stage",
+		"Description": "Come and see the Krampus show @ 16:15 at the Ritual stage",
+		"CreateLocalPush": "false",
+		"NotifyDate": "2026-12-13 16:05:36",
+		"ExtraData": "",
+		"ActionOnClick": "",
+		"VisibleInList": "true",
+		"VisibleInListFrom": "2026-12-13 16:05:36",
+		"VisibleInListTo": "2027-02-11 16:05:36"
+	},
+	{
 		"Key": "68",
 		"TargetOS": "android,ios",
 		"PushType": "serverpush",
@@ -462,21 +478,5 @@
 		"VisibleInList": "true",
 		"VisibleInListFrom": "2026-09-26 15:50:21",
 		"VisibleInListTo": "2026-11-25 15:50:21"
-	},
-	{
-		"Key": "39",
-		"TargetOS": "android,ios",
-		"PushType": "serverpush",
-		"DateFormat": "yyyy-MM-dd HH:mm:ss",
-		"CreateDate": "2026-09-26 15:30:04",
-		"Title": "DARE TO TRUST YOUR NOSE?",
-		"Description": "Visit inner Sanctvm and play a mysterious little game of “Guess the Scent”. Can you identify what’s hiding inside?",
-		"CreateLocalPush": "false",
-		"NotifyDate": "2026-09-26 15:30:04",
-		"ExtraData": "",
-		"ActionOnClick": "",
-		"VisibleInList": "true",
-		"VisibleInListFrom": "2026-09-26 15:30:04",
-		"VisibleInListTo": "2026-11-25 15:30:04"
 	}
 ]
