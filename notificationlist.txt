@@ -1,5 +1,21 @@
 ﻿[
 	{
+		"Key": "72",
+		"TargetOS": "android,ios",
+		"PushType": "serverpush",
+		"DateFormat": "yyyy-MM-dd HH:mm:ss",
+		"CreateDate": "2026-12-13 17:45:58",
+		"Title": "Thank you for visiting De Duystere Markt",
+		"Description": "Thank you for visiting De Duystere Markt. We’ll see you at the next edition in Eindhoven on May 1 and 2, 2027",
+		"CreateLocalPush": "false",
+		"NotifyDate": "2026-12-13 17:45:58",
+		"ExtraData": "",
+		"ActionOnClick": "",
+		"VisibleInList": "true",
+		"VisibleInListFrom": "2026-12-13 17:45:58",
+		"VisibleInListTo": "2027-02-11 17:45:58"
+	},
+	{
 		"Key": "71",
 		"TargetOS": "android,ios",
 		"PushType": "serverpush",
@@ -462,21 +478,5 @@
 		"VisibleInList": "true",
 		"VisibleInListFrom": "2026-09-26 19:06:02",
 		"VisibleInListTo": "2026-11-25 19:06:02"
-	},
-	{
-		"Key": "42",
-		"TargetOS": "android,ios",
-		"PushType": "serverpush",
-		"DateFormat": "yyyy-MM-dd HH:mm:ss",
-		"CreateDate": "2026-09-26 18:30:39",
-		"Title": "CAPTURE YOUR MOMENT",
-		"Description": "Photograph the Vanitas still life of Roman Schapp, pose next to our life-sized poster or get a picture with reptiles. Find your favourite photo spot at De Duystere Markt!",
-		"CreateLocalPush": "false",
-		"NotifyDate": "2026-09-26 18:30:39",
-		"ExtraData": "",
-		"ActionOnClick": "",
-		"VisibleInList": "true",
-		"VisibleInListFrom": "2026-09-26 18:30:39",
-		"VisibleInListTo": "2026-11-25 18:30:39"
 	}
 ]
