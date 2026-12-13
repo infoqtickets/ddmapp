@@ -1,5 +1,21 @@
 ﻿[
 	{
+		"Key": "65",
+		"TargetOS": "android,ios",
+		"PushType": "serverpush",
+		"DateFormat": "yyyy-MM-dd HH:mm:ss",
+		"CreateDate": "2026-12-13 13:05:05",
+		"Title": "The Pain Theatre @ Extreme stage",
+		"Description": "The Pain Theatre will perform soon @ 13:15 at the Extreme stage. Not for the fainthearted.",
+		"CreateLocalPush": "false",
+		"NotifyDate": "2026-12-13 13:05:05",
+		"ExtraData": "",
+		"ActionOnClick": "",
+		"VisibleInList": "true",
+		"VisibleInListFrom": "2026-12-13 13:05:05",
+		"VisibleInListTo": "2027-02-11 13:05:05"
+	},
+	{
 		"Key": "64",
 		"TargetOS": "android,ios",
 		"PushType": "serverpush",
@@ -462,21 +478,5 @@
 		"VisibleInList": "true",
 		"VisibleInListFrom": "2026-09-26 14:30:22",
 		"VisibleInListTo": "2026-11-25 14:30:22"
-	},
-	{
-		"Key": "35",
-		"TargetOS": "android,ios",
-		"PushType": "serverpush",
-		"DateFormat": "yyyy-MM-dd HH:mm:ss",
-		"CreateDate": "2026-09-26 14:00:52",
-		"Title": "WELCOME TO DE DUYSTERE MARKT 🖤",
-		"Description": "Whether you’re already exploring or still on your way: welcome to De Duystere Markt Roeselare. Have a wonderful day!",
-		"CreateLocalPush": "false",
-		"NotifyDate": "2026-09-26 14:00:52",
-		"ExtraData": "",
-		"ActionOnClick": "",
-		"VisibleInList": "true",
-		"VisibleInListFrom": "2026-09-26 14:00:52",
-		"VisibleInListTo": "2026-11-25 14:00:52"
 	}
 ]
