@@ -1,5 +1,21 @@
 ﻿[
 	{
+		"Key": "70",
+		"TargetOS": "android,ios",
+		"PushType": "serverpush",
+		"DateFormat": "yyyy-MM-dd HH:mm:ss",
+		"CreateDate": "2026-12-13 16:05:43",
+		"Title": "Dear Omen @ Rising stage",
+		"Description": "Join us for the final live performance of the weekend with Dear Omen, a three-piece, heavy-hearted gothic rock band from Amsterdam. They will perform soon @ 16:15 at the Rising stage",
+		"CreateLocalPush": "false",
+		"NotifyDate": "2026-12-13 16:05:43",
+		"ExtraData": "",
+		"ActionOnClick": "",
+		"VisibleInList": "true",
+		"VisibleInListFrom": "2026-12-13 16:05:43",
+		"VisibleInListTo": "2027-02-11 16:05:43"
+	},
+	{
 		"Key": "69",
 		"TargetOS": "android,ios",
 		"PushType": "serverpush",
@@ -462,21 +478,5 @@
 		"VisibleInList": "true",
 		"VisibleInListFrom": "2026-09-26 17:20:34",
 		"VisibleInListTo": "2026-11-25 17:20:34"
-	},
-	{
-		"Key": "40",
-		"TargetOS": "android,ios",
-		"PushType": "serverpush",
-		"DateFormat": "yyyy-MM-dd HH:mm:ss",
-		"CreateDate": "2026-09-26 15:50:21",
-		"Title": "SATANIC WITCH — 16:00",
-		"Description": "Satanic Witch takes the stage at 16:00. Join us!",
-		"CreateLocalPush": "false",
-		"NotifyDate": "2026-09-26 15:50:21",
-		"ExtraData": "",
-		"ActionOnClick": "",
-		"VisibleInList": "true",
-		"VisibleInListFrom": "2026-09-26 15:50:21",
-		"VisibleInListTo": "2026-11-25 15:50:21"
 	}
 ]
