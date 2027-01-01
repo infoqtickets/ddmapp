@@ -80,6 +80,14 @@
 					</div>
                 </div>
 				
+				<!-- Tickets -->
+				<div class="title-bar" id="shoptitle" style="display: none;">
+					<h3 class="dz-title">Tickets</h3>
+				</div>
+				<div id="shopblocks"></div>
+				<!-- Tickets End -->
+
+				<!-- My Tickets -->
 				<div class="title-bar">
 					<h3 class="dz-title">My Tickets</h3>
 				</div>
@@ -90,13 +98,8 @@
 						<a href="javascript:sendToDotNet('popupinternal_tickets.html')" class="btn btn-primary w-100">My Tickets</a>
 					</div>
 				</div>
+				<!-- My Tickets End -->
 				
-				<!-- Tickets -->
-				<div class="title-bar" id="shoptitle" style="display: none;">
-					<h3 class="dz-title">Tickets</h3>
-				</div>
-				<div id="shopblocks"></div>
-				<!-- Tickets End -->
 				
 				<!-- Tickets -->
 <!--				<div class="title-bar">
@@ -289,6 +292,24 @@ No market. Music only.<br>
       shopText:       "Buy your tickets now before it's too late. Saturday tickets are popular.",
       shopButtonText: "Buy tickets for Genk",
       shopButtonUrl:  "javascript:sendToDotNet('openurl_https://shop.qtickets.nl/deduysteremarkt/?code=EA5C717857B9DFEF1');"
+    },
+    {
+      naam:         "Einghoven edition",
+      timerStart:   "2026-12-30T10:00:00+01:00",
+      eventStart:   "2027-05-01T13:00:00+01:00",
+      eventEind:    "2027-05-02T16:00:00+02:00",
+      subtitelVoor: "Klokgebouw, Eindhoven, Nederland",
+      subVoorStart: "2026-12-30T10:00:00+01:00",
+      subVoorEind:  "2027-05-02T18:00:00+02:00",
+      subtitelNa:   "Thanks for joining us — see you next edition",
+      subNaStart:   "2027-05-02T18:00:00+02:00",
+      subNaEind:    "2027-05-09T18:00:00+02:00",
+      shopStart:      "2027-01-03T11:55:00+01:00",
+      shopEind:       "2027-05-02T16:00:00+02:00",
+      shopTitle:      "Get your tickets now for Eindhoven",
+      shopText:       "Buy your tickets now before it's too late. Saturday tickets are popular.",
+      shopButtonText: "Buy tickets for Eindhoven",
+      shopButtonUrl:  "javascript:sendToDotNet('openurl_https://https://shop.qtickets.nl/deduysteremarktnl/?code=EBB3BE3292C7C7402ZZZ');"
     }
   ];
 
@@ -710,7 +731,7 @@ receiveFromDotNet = function (msg) {
 };
 
 // Bij het laden van de pagina één keer controleren
-$(document).ready(checkAppVersion);
+//$(document).ready(checkAppVersion);
 // ---------- App version check End ----------
 </script>
 </body>
